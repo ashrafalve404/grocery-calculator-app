@@ -1,0 +1,27 @@
+{
+    "cli": {
+        "version": ">= 3.0.0"
+    },
+    "build": {
+        "production": {
+            "android": {
+                "buildType": "app-bundle",
+                "gradleCommand": ":app:bundleRelease"
+            },
+            "channel": "production"
+        },
+        "preview": {
+            "android": {
+                "buildType": "apk"
+            },
+            "channel": "preview"
+        }
+    },
+    "submit": {
+        "production": {
+            "android": {
+                "package": "com.ashraf.grocerycalculator"
+            }
+        }
+    }
+}
